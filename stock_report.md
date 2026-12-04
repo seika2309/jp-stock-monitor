@@ -1,14 +1,20 @@
 # 日本购物网站库存报告
 
-更新时间：2026-12-04 06:38:38
+更新时间：2026-12-04 15:37:51
 
 ## 库存统计
 
-- ETRÉ TOKYO：商品 415 个，缺货规格 228 个
+- ETRÉ TOKYO：商品 426 个，缺货规格 239 个
 - LIFE's #203：商品 462 个，缺货规格 0 个
 
 ## 最近库存变化
 
+- [ETRÉ TOKYO] SANTEレザーコサージュ   : in_stock → out_of_stock
+- [ETRÉ TOKYO] ハーフスリーブハイネックシアープルオーバー   : in_stock → out_of_stock
+- [ETRÉ TOKYO] Dr.Vranjes 250ml   : in_stock → out_of_stock
+- [ETRÉ TOKYO] リネンライクエアリータックパンツ   : in_stock → out_of_stock
+- [ETRÉ TOKYO] エアリーコットンガーメントダイボリュームスカート   : in_stock → out_of_stock
+- [ETRÉ TOKYO] タンクトップコンビロングワンピース   : in_stock → out_of_stock
 - [ETRÉ TOKYO] 砂化粧釉マグカップ   : out_of_stock → in_stock
 - [ETRÉ TOKYO] three dots パウダリーコットンTee   : out_of_stock → in_stock
 - [ETRÉ TOKYO] カラーメローシアーTee   : out_of_stock → in_stock
@@ -53,9 +59,3 @@
 - [ETRÉ TOKYO] フレアシルエットニットオールインワン   : out_of_stock → in_stock
 - [ETRÉ TOKYO] センターシームパイルロングワンピース   : out_of_stock → in_stock
 - [ETRÉ TOKYO] パテッドソフトスニーカー   : out_of_stock → in_stock
-- [ETRÉ TOKYO] ナローショルダースウェードミニバッグ   : out_of_stock → in_stock
-- [ETRÉ TOKYO] Zoff｜ETRE TOKYO Wellington Metal Glasses   : out_of_stock → in_stock
-- [ETRÉ TOKYO] Zoff｜ETRE TOKYO Oval Sunglasses   : out_of_stock → in_stock
-- [ETRÉ TOKYO] スクエアバックルベルト   : out_of_stock → in_stock
-- [ETRÉ TOKYO] ウールツイルボックスジャケット   : out_of_stock → in_stock
-- [ETRÉ TOKYO] SANTEウエストシェイプテーラージャケット   : out_of_stock → in_stock
