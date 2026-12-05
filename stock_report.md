@@ -1,6 +1,6 @@
 # 日本购物网站库存报告
 
-更新时间：2026-12-05 12:57:51
+更新时间：2026-12-05 21:08:31
 
 ## 库存统计
 
@@ -9,6 +9,18 @@
 
 ## 最近库存变化
 
+- [ETRÉ TOKYO] 砂化粧釉マグカップ   : unknown → in_stock
+- [ETRÉ TOKYO] スクエアバックルベルト   : unknown → in_stock
+- [ETRÉ TOKYO] アウトタックセミワイドパンツ   : unknown → in_stock
+- [ETRÉ TOKYO] ラムウールメルトンキャップ   : unknown → in_stock
+- [ETRÉ TOKYO] ホースモチーフハンドニットブルゾン   : unknown → in_stock
+- [ETRÉ TOKYO] ボールドショルダーベロアワンピース   : unknown → in_stock
+- [ETRÉ TOKYO] トリミングレースオールインワン   : preorder → in_stock
+- [ETRÉ TOKYO] エンブロイダリーシアーカーディガン   : preorder → in_stock
+- [ETRÉ TOKYO] バッククロスノースリプルオーバー   : preorder → in_stock
+- [ETRÉ TOKYO] シアーベロアレギンス   : preorder → in_stock
+- [ETRÉ TOKYO] コットンサテンレースコンビオールインワン   : preorder → in_stock
+- [ETRÉ TOKYO] トリミングレースシルクスカーフ   : preorder → in_stock
 - [ETRÉ TOKYO] 砂化粧釉マグカップ   : in_stock → unknown
 - [ETRÉ TOKYO] アイレットクル－ネックロンTee   : out_of_stock → in_stock
 - [ETRÉ TOKYO] クレープダブルガーゼリラクシーパンツ   : out_of_stock → in_stock
@@ -47,15 +59,3 @@
 - [ETRÉ TOKYO] トリミングレースシルクスカーフ   : in_stock → preorder
 - [ETRÉ TOKYO] SANTEレザーコサージュ   : in_stock → out_of_stock
 - [ETRÉ TOKYO] ハーフスリーブハイネックシアープルオーバー   : in_stock → out_of_stock
-- [ETRÉ TOKYO] Dr.Vranjes 250ml   : in_stock → out_of_stock
-- [ETRÉ TOKYO] リネンライクエアリータックパンツ   : in_stock → out_of_stock
-- [ETRÉ TOKYO] エアリーコットンガーメントダイボリュームスカート   : in_stock → out_of_stock
-- [ETRÉ TOKYO] タンクトップコンビロングワンピース   : in_stock → out_of_stock
-- [ETRÉ TOKYO] 砂化粧釉マグカップ   : out_of_stock → in_stock
-- [ETRÉ TOKYO] three dots パウダリーコットンTee   : out_of_stock → in_stock
-- [ETRÉ TOKYO] カラーメローシアーTee   : out_of_stock → in_stock
-- [ETRÉ TOKYO] SANTEレザーコサージュ   : out_of_stock → in_stock
-- [ETRÉ TOKYO] オフショルダーボリュームスリーブブラウス   : out_of_stock → in_stock
-- [ETRÉ TOKYO] ハーフスリーブハイネックシアープルオーバー   : out_of_stock → in_stock
-- [ETRÉ TOKYO] AMPHI×ETRE TOKYOフィットカップインキャミソール   : out_of_stock → in_stock
-- [ETRÉ TOKYO] Dr.Vranjes 250ml   : out_of_stock → in_stock
