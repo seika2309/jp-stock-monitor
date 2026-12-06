@@ -1,14 +1,18 @@
 # 日本购物网站库存报告
 
-更新时间：2026-12-06 02:14:40
+更新时间：2026-12-06 11:13:30
 
 ## 库存统计
 
-- ETRÉ TOKYO：商品 426 个，缺货规格 228 个
+- ETRÉ TOKYO：商品 426 个，缺货规格 224 个
 - LIFE's #203：商品 462 个，缺货规格 0 个
 
 ## 最近库存变化
 
+- [ETRÉ TOKYO] 2合炊き土鍋   : out_of_stock → in_stock
+- [ETRÉ TOKYO] カトラリーケース大   : out_of_stock → in_stock
+- [ETRÉ TOKYO] カトラリーケース小   : out_of_stock → in_stock
+- [ETRÉ TOKYO] 白陶土黒田釉オーバルプレート小   : out_of_stock → in_stock
 - [ETRÉ TOKYO] 砂化粧釉マグカップ   : unknown → in_stock
 - [ETRÉ TOKYO] スクエアバックルベルト   : unknown → in_stock
 - [ETRÉ TOKYO] アウトタックセミワイドパンツ   : unknown → in_stock
@@ -55,7 +59,3 @@
 - [ETRÉ TOKYO] エンブロイダリーシアーカーディガン   : in_stock → preorder
 - [ETRÉ TOKYO] バッククロスノースリプルオーバー   : in_stock → preorder
 - [ETRÉ TOKYO] シアーベロアレギンス   : in_stock → preorder
-- [ETRÉ TOKYO] コットンサテンレースコンビオールインワン   : in_stock → preorder
-- [ETRÉ TOKYO] トリミングレースシルクスカーフ   : in_stock → preorder
-- [ETRÉ TOKYO] SANTEレザーコサージュ   : in_stock → out_of_stock
-- [ETRÉ TOKYO] ハーフスリーブハイネックシアープルオーバー   : in_stock → out_of_stock
