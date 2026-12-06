@@ -1,61 +1,61 @@
 # 日本购物网站库存报告
 
-更新时间：2026-12-06 11:13:30
+更新时间：2026-12-06 19:46:31
 
 ## 库存统计
 
-- ETRÉ TOKYO：商品 426 个，缺货规格 224 个
+- ETRÉ TOKYO：商品 426 个，缺货规格 345 个
 - LIFE's #203：商品 462 个，缺货规格 0 个
 
 ## 最近库存变化
 
-- [ETRÉ TOKYO] 2合炊き土鍋   : out_of_stock → in_stock
-- [ETRÉ TOKYO] カトラリーケース大   : out_of_stock → in_stock
-- [ETRÉ TOKYO] カトラリーケース小   : out_of_stock → in_stock
-- [ETRÉ TOKYO] 白陶土黒田釉オーバルプレート小   : out_of_stock → in_stock
-- [ETRÉ TOKYO] 砂化粧釉マグカップ   : unknown → in_stock
-- [ETRÉ TOKYO] スクエアバックルベルト   : unknown → in_stock
-- [ETRÉ TOKYO] アウトタックセミワイドパンツ   : unknown → in_stock
-- [ETRÉ TOKYO] ラムウールメルトンキャップ   : unknown → in_stock
-- [ETRÉ TOKYO] ホースモチーフハンドニットブルゾン   : unknown → in_stock
-- [ETRÉ TOKYO] ボールドショルダーベロアワンピース   : unknown → in_stock
-- [ETRÉ TOKYO] トリミングレースオールインワン   : preorder → in_stock
-- [ETRÉ TOKYO] エンブロイダリーシアーカーディガン   : preorder → in_stock
-- [ETRÉ TOKYO] バッククロスノースリプルオーバー   : preorder → in_stock
-- [ETRÉ TOKYO] シアーベロアレギンス   : preorder → in_stock
-- [ETRÉ TOKYO] コットンサテンレースコンビオールインワン   : preorder → in_stock
-- [ETRÉ TOKYO] トリミングレースシルクスカーフ   : preorder → in_stock
-- [ETRÉ TOKYO] 砂化粧釉マグカップ   : in_stock → unknown
-- [ETRÉ TOKYO] アイレットクル－ネックロンTee   : out_of_stock → in_stock
-- [ETRÉ TOKYO] クレープダブルガーゼリラクシーパンツ   : out_of_stock → in_stock
-- [ETRÉ TOKYO] センタークリースクリーンパンツ   : out_of_stock → in_stock
-- [ETRÉ TOKYO] トリアセテートオックスリラクシーパンツ   : out_of_stock → in_stock
-- [ETRÉ TOKYO] パターンニットカプリパンツ   : out_of_stock → in_stock
-- [ETRÉ TOKYO] アイレットリラクシーパンツ   : out_of_stock → in_stock
-- [ETRÉ TOKYO] スクエアバックルベルト   : in_stock → unknown
-- [ETRÉ TOKYO] クルーネックキャンディースリーブプルオーバー   : out_of_stock → in_stock
-- [ETRÉ TOKYO] ピンタックシャツ   : out_of_stock → in_stock
-- [ETRÉ TOKYO] SANTEカフプリーツシャツ   : out_of_stock → in_stock
-- [ETRÉ TOKYO] ボリュームスリーブバルーンシャツ   : out_of_stock → in_stock
-- [ETRÉ TOKYO] サプルフェイクレザーシャツ   : out_of_stock → in_stock
-- [ETRÉ TOKYO] オーバーサイズデニムシャツ   : out_of_stock → in_stock
-- [ETRÉ TOKYO] アウトタックセミワイドパンツ   : in_stock → unknown
-- [ETRÉ TOKYO] ラムウールメルトンキャップ   : in_stock → unknown
-- [ETRÉ TOKYO] アイレットニットストール   : in_stock → out_of_stock
-- [ETRÉ TOKYO] カシミヤストール   : in_stock → out_of_stock
-- [ETRÉ TOKYO] スウェードライクヘアバンド   : in_stock → out_of_stock
-- [ETRÉ TOKYO] ヘッドアクセセット   : in_stock → out_of_stock
-- [ETRÉ TOKYO] ジルコン白釉湯呑み   : in_stock → out_of_stock
-- [ETRÉ TOKYO] ジルコン白釉スクエアプレート大   : in_stock → out_of_stock
-- [ETRÉ TOKYO] ジルコン白釉スクエアプレート中   : in_stock → out_of_stock
-- [ETRÉ TOKYO] ホースモチーフハンドニットブルゾン   : in_stock → unknown
-- [ETRÉ TOKYO] フロントファスナーニットオールインワン   : out_of_stock → in_stock
-- [ETRÉ TOKYO] ボールドショルダーベロアワンピース   : out_of_stock → unknown
-- [ETRÉ TOKYO] スキンジュエリーゴールドネックレス   : out_of_stock → in_stock
-- [ETRÉ TOKYO] アルファベットレタードチャーム A-G   : out_of_stock → in_stock
-- [ETRÉ TOKYO] アルファベットレタードチャーム H-N   : out_of_stock → in_stock
-- [ETRÉ TOKYO] アルファベットレタードチャーム O-U   : out_of_stock → in_stock
-- [ETRÉ TOKYO] トリミングレースオールインワン   : in_stock → preorder
-- [ETRÉ TOKYO] エンブロイダリーシアーカーディガン   : in_stock → preorder
-- [ETRÉ TOKYO] バッククロスノースリプルオーバー   : in_stock → preorder
-- [ETRÉ TOKYO] シアーベロアレギンス   : in_stock → preorder
+- [ETRÉ TOKYO] 砂化粧釉マグカップ   : in_stock → out_of_stock
+- [ETRÉ TOKYO] 2合炊き土鍋   : in_stock → out_of_stock
+- [ETRÉ TOKYO] カトラリーケース大   : in_stock → out_of_stock
+- [ETRÉ TOKYO] カトラリーケース小   : in_stock → out_of_stock
+- [ETRÉ TOKYO] 白陶土黒田釉オーバルプレート小   : in_stock → out_of_stock
+- [ETRÉ TOKYO] Dr.Vranjes 500ml   : in_stock → out_of_stock
+- [ETRÉ TOKYO] Dr.Vranjes 500ml REFILL   : in_stock → out_of_stock
+- [ETRÉ TOKYO] Dr.Vranjes Collection 250ml   : in_stock → out_of_stock
+- [ETRÉ TOKYO] Dr.Vranjes Collection 500ml   : in_stock → out_of_stock
+- [ETRÉ TOKYO] Dr.Vranjes Collection 500ml REFILL   : in_stock → out_of_stock
+- [ETRÉ TOKYO] Dr.Vranjes ROSSO NOBILE 250ml   : in_stock → out_of_stock
+- [ETRÉ TOKYO] Silver925クラッチピアス   : in_stock → out_of_stock
+- [ETRÉ TOKYO] チェーンステッチテーブルマットセット   : in_stock → out_of_stock
+- [ETRÉ TOKYO] チェーンステッチコースターセット   : in_stock → out_of_stock
+- [ETRÉ TOKYO] チェーンステッチ割烹着   : in_stock → out_of_stock
+- [ETRÉ TOKYO] フェイクレザールームシューズ   : in_stock → out_of_stock
+- [ETRÉ TOKYO] 2パックアイレットカーディガン   : in_stock → out_of_stock
+- [ETRÉ TOKYO] フロントオープンタンクチュニック   : in_stock → out_of_stock
+- [ETRÉ TOKYO] スリーブレスレースコットンブラウス   : in_stock → out_of_stock
+- [ETRÉ TOKYO] フェイクスウェード2wayキャミチュニック   : in_stock → out_of_stock
+- [ETRÉ TOKYO] オープンネックハーフスリーブシャツ   : in_stock → out_of_stock
+- [ETRÉ TOKYO] ギャザーボリュームブラウス   : in_stock → out_of_stock
+- [ETRÉ TOKYO] レースコンビフロントオープンキャミソール   : in_stock → out_of_stock
+- [ETRÉ TOKYO] ダブルニットヘンリータンクトップ   : in_stock → out_of_stock
+- [ETRÉ TOKYO] ショルダーパットニットTee   : in_stock → out_of_stock
+- [ETRÉ TOKYO] ショルダータックスリーブレスプルオーバー   : in_stock → out_of_stock
+- [ETRÉ TOKYO] 2パックアイレットTee   : in_stock → out_of_stock
+- [ETRÉ TOKYO] アイスパックオーバーサイズTee   : in_stock → out_of_stock
+- [ETRÉ TOKYO] リングドットフライスタンクトップ   : in_stock → out_of_stock
+- [ETRÉ TOKYO] コンパクトフライスTee   : in_stock → out_of_stock
+- [ETRÉ TOKYO] アイレットクル－ネックロンTee   : in_stock → out_of_stock
+- [ETRÉ TOKYO] クレープダブルガーゼリラクシーパンツ   : in_stock → out_of_stock
+- [ETRÉ TOKYO] センタークリースクリーンパンツ   : in_stock → out_of_stock
+- [ETRÉ TOKYO] トリアセテートオックスリラクシーパンツ   : in_stock → out_of_stock
+- [ETRÉ TOKYO] パターンニットカプリパンツ   : in_stock → out_of_stock
+- [ETRÉ TOKYO] アイレットリラクシーパンツ   : in_stock → out_of_stock
+- [ETRÉ TOKYO] フロントデザインタックパンツ   : in_stock → out_of_stock
+- [ETRÉ TOKYO] ボリュームミディスカート   : in_stock → out_of_stock
+- [ETRÉ TOKYO] ビーズモチーフIラインスカート   : in_stock → out_of_stock
+- [ETRÉ TOKYO] レースコットンキャミワンピース   : in_stock → out_of_stock
+- [ETRÉ TOKYO] フレアシルエットニットオールインワン   : in_stock → out_of_stock
+- [ETRÉ TOKYO] センターシームパイルロングワンピース   : in_stock → out_of_stock
+- [ETRÉ TOKYO] パテッドソフトスニーカー   : in_stock → out_of_stock
+- [ETRÉ TOKYO] ナローショルダースウェードミニバッグ   : in_stock → out_of_stock
+- [ETRÉ TOKYO] Zoff｜ETRE TOKYO Wellington Metal Glasses   : in_stock → out_of_stock
+- [ETRÉ TOKYO] Zoff｜ETRE TOKYO Oval Sunglasses   : in_stock → out_of_stock
+- [ETRÉ TOKYO] スクエアバックルベルト   : in_stock → out_of_stock
+- [ETRÉ TOKYO] ウールツイルボックスジャケット   : in_stock → out_of_stock
+- [ETRÉ TOKYO] SANTEウエストシェイプテーラージャケット   : in_stock → out_of_stock
+- [ETRÉ TOKYO] ボンディングニットフリースブルゾン   : in_stock → out_of_stock
