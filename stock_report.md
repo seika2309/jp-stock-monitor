@@ -1,6 +1,6 @@
 # 日本购物网站库存报告
 
-更新时间：2026-12-11 20:40:19
+更新时间：2026-12-12 10:57:24
 
 ## 库存统计
 
@@ -9,6 +9,11 @@
 
 ## 最近库存变化
 
+- [ETRÉ TOKYO] スリークラインコーデュロイパンツ   : unknown → in_stock
+- [ETRÉ TOKYO] ショルダーギャザーベルベットトップス   : unknown → in_stock
+- [ETRÉ TOKYO] ローゲージクルーネックニットプルオーバー   : unknown → in_stock
+- [ETRÉ TOKYO] ボールドショルダーベロアワンピース   : unknown → in_stock
+- [ETRÉ TOKYO] スキンジュエリーゴールドネックレス   : unknown → in_stock
 - [ETRÉ TOKYO] 2合炊き土鍋   : out_of_stock → in_stock
 - [ETRÉ TOKYO] カトラリーケース大   : out_of_stock → in_stock
 - [ETRÉ TOKYO] カトラリーケース小   : out_of_stock → in_stock
@@ -54,8 +59,3 @@
 - [ETRÉ TOKYO] ショルダーパットニットTee   : out_of_stock → in_stock
 - [ETRÉ TOKYO] ショルダータックスリーブレスプルオーバー   : out_of_stock → in_stock
 - [ETRÉ TOKYO] 2パックアイレットTee   : out_of_stock → in_stock
-- [ETRÉ TOKYO] アイスパックオーバーサイズTee   : out_of_stock → in_stock
-- [ETRÉ TOKYO] リングドットフライスタンクトップ   : out_of_stock → in_stock
-- [ETRÉ TOKYO] コンパクトフライスTee   : out_of_stock → in_stock
-- [ETRÉ TOKYO] アイレットクル－ネックロンTee   : out_of_stock → in_stock
-- [ETRÉ TOKYO] クレープダブルガーゼリラクシーパンツ   : out_of_stock → in_stock
