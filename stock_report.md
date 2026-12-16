@@ -1,6 +1,6 @@
 # 日本购物网站库存报告
 
-更新时间：2026-12-16 10:09:14
+更新时间：2026-12-16 20:13:02
 
 ## 库存统计
 
@@ -9,6 +9,15 @@
 
 ## 最近库存变化
 
+- [ETRÉ TOKYO] ダブルクロススリーブレスカップインプルオーバー   : unknown → in_stock
+- [ETRÉ TOKYO] スリークラインコーデュロイパンツ   : unknown → in_stock
+- [ETRÉ TOKYO] ショルダーギャザーベルベットトップス   : unknown → in_stock
+- [ETRÉ TOKYO] ローゲージクルーネックニットプルオーバー   : unknown → in_stock
+- [ETRÉ TOKYO] オーナメンタルケーブルニットプルオーバー   : unknown → in_stock
+- [ETRÉ TOKYO] Uネックウエストシェイプニットプルオーバー   : unknown → in_stock
+- [ETRÉ TOKYO] コットンカシミヤバイカラーパイピングロンtee   : unknown → in_stock
+- [ETRÉ TOKYO] ボールドショルダーベロアワンピース   : unknown → in_stock
+- [ETRÉ TOKYO] スキンジュエリーゴールドネックレス   : unknown → in_stock
 - [ETRÉ TOKYO] コンバーティブルカラーミディリバーコート   : in_stock → out_of_stock
 - [ETRÉ TOKYO] Marmot×ETRE TOKYO Stand Collar Vertical Down Coat   : in_stock → out_of_stock
 - [ETRÉ TOKYO] Marmot×ETRE TOKYO Vertical Short Down Jacket   : in_stock → out_of_stock
@@ -50,12 +59,3 @@
 - [ETRÉ TOKYO] ショルダーパットニットTee   : out_of_stock → in_stock
 - [ETRÉ TOKYO] ショルダータックスリーブレスプルオーバー   : out_of_stock → in_stock
 - [ETRÉ TOKYO] 2パックアイレットTee   : out_of_stock → in_stock
-- [ETRÉ TOKYO] アイスパックオーバーサイズTee   : out_of_stock → in_stock
-- [ETRÉ TOKYO] リングドットフライスタンクトップ   : out_of_stock → in_stock
-- [ETRÉ TOKYO] コンパクトフライスTee   : out_of_stock → in_stock
-- [ETRÉ TOKYO] アイレットクル－ネックロンTee   : out_of_stock → in_stock
-- [ETRÉ TOKYO] クレープダブルガーゼリラクシーパンツ   : out_of_stock → in_stock
-- [ETRÉ TOKYO] ダブルガーゼピンタックワイドパンツ   : out_of_stock → in_stock
-- [ETRÉ TOKYO] センタークリースクリーンパンツ   : out_of_stock → in_stock
-- [ETRÉ TOKYO] トリアセテートオックスリラクシーパンツ   : out_of_stock → in_stock
-- [ETRÉ TOKYO] パターンニットカプリパンツ   : out_of_stock → in_stock
