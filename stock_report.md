@@ -1,14 +1,20 @@
 # 日本购物网站库存报告
 
-更新时间：2026-12-15 22:41:07
+更新时间：2026-12-16 10:09:14
 
 ## 库存统计
 
-- ETRÉ TOKYO：商品 431 个，缺货规格 196 个
+- ETRÉ TOKYO：商品 431 个，缺货规格 202 个
 - LIFE's #203：商品 462 个，缺货规格 0 个
 
 ## 最近库存变化
 
+- [ETRÉ TOKYO] コンバーティブルカラーミディリバーコート   : in_stock → out_of_stock
+- [ETRÉ TOKYO] Marmot×ETRE TOKYO Stand Collar Vertical Down Coat   : in_stock → out_of_stock
+- [ETRÉ TOKYO] Marmot×ETRE TOKYO Vertical Short Down Jacket   : in_stock → out_of_stock
+- [ETRÉ TOKYO] メルトンコクーンコート   : in_stock → out_of_stock
+- [ETRÉ TOKYO] フェイクムートンリバーシブルコート   : in_stock → out_of_stock
+- [ETRÉ TOKYO] ファーカラーパディングブルゾン   : in_stock → out_of_stock
 - [ETRÉ TOKYO] 2合炊き土鍋   : out_of_stock → in_stock
 - [ETRÉ TOKYO] カトラリーケース大   : out_of_stock → in_stock
 - [ETRÉ TOKYO] カトラリーケース小   : out_of_stock → in_stock
@@ -53,9 +59,3 @@
 - [ETRÉ TOKYO] センタークリースクリーンパンツ   : out_of_stock → in_stock
 - [ETRÉ TOKYO] トリアセテートオックスリラクシーパンツ   : out_of_stock → in_stock
 - [ETRÉ TOKYO] パターンニットカプリパンツ   : out_of_stock → in_stock
-- [ETRÉ TOKYO] アイレットリラクシーパンツ   : out_of_stock → in_stock
-- [ETRÉ TOKYO] フロントデザインタックパンツ   : out_of_stock → in_stock
-- [ETRÉ TOKYO] ボリュームミディスカート   : out_of_stock → in_stock
-- [ETRÉ TOKYO] ビーズモチーフIラインスカート   : out_of_stock → in_stock
-- [ETRÉ TOKYO] ディストレストストレートデニム   : out_of_stock → in_stock
-- [ETRÉ TOKYO] レースコットンキャミワンピース   : out_of_stock → in_stock
