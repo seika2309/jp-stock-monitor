@@ -1,14 +1,24 @@
 # 日本购物网站库存报告
 
-更新时间：2026-12-17 01:47:58
+更新时间：2026-12-17 08:02:39
 
 ## 库存统计
 
-- ETRÉ TOKYO：商品 431 个，缺货规格 346 个
+- ETRÉ TOKYO：商品 432 个，缺货规格 357 个
 - LIFE's #203：商品 462 个，缺货规格 0 个
 
 ## 最近库存变化
 
+- [ETRÉ TOKYO] three dots オーガニックコットンクルーネックTee   : in_stock → out_of_stock
+- [ETRÉ TOKYO] three dots サンデットジャージークルーネックTee   : in_stock → out_of_stock
+- [ETRÉ TOKYO] three dots パウダリーコットンTee   : in_stock → out_of_stock
+- [ETRÉ TOKYO] カラーメローシアーTee   : in_stock → out_of_stock
+- [ETRÉ TOKYO] オフショルダーボリュームスリーブブラウス   : in_stock → out_of_stock
+- [ETRÉ TOKYO] タックイージーパンツ   : in_stock → out_of_stock
+- [ETRÉ TOKYO] スウェードギャザーローファー   : in_stock → out_of_stock
+- [ETRÉ TOKYO] スクエアバックルベルト   : in_stock → out_of_stock
+- [ETRÉ TOKYO] ヘアリーミックスニットプルオーバー   : in_stock → out_of_stock
+- [ETRÉ TOKYO] ラムウールメルトンキャップ   : in_stock → out_of_stock
 - [ETRÉ TOKYO] 2合炊き土鍋   : in_stock → out_of_stock
 - [ETRÉ TOKYO] カトラリーケース大   : in_stock → out_of_stock
 - [ETRÉ TOKYO] カトラリーケース小   : in_stock → out_of_stock
@@ -49,13 +59,3 @@
 - [ETRÉ TOKYO] コンパクトフライスTee   : in_stock → out_of_stock
 - [ETRÉ TOKYO] アイレットクル－ネックロンTee   : in_stock → out_of_stock
 - [ETRÉ TOKYO] クレープダブルガーゼリラクシーパンツ   : in_stock → out_of_stock
-- [ETRÉ TOKYO] ダブルガーゼピンタックワイドパンツ   : in_stock → out_of_stock
-- [ETRÉ TOKYO] センタークリースクリーンパンツ   : in_stock → out_of_stock
-- [ETRÉ TOKYO] トリアセテートオックスリラクシーパンツ   : in_stock → out_of_stock
-- [ETRÉ TOKYO] パターンニットカプリパンツ   : in_stock → out_of_stock
-- [ETRÉ TOKYO] アイレットリラクシーパンツ   : in_stock → out_of_stock
-- [ETRÉ TOKYO] フロントデザインタックパンツ   : in_stock → out_of_stock
-- [ETRÉ TOKYO] ボリュームミディスカート   : in_stock → out_of_stock
-- [ETRÉ TOKYO] ビーズモチーフIラインスカート   : in_stock → out_of_stock
-- [ETRÉ TOKYO] ディストレストストレートデニム   : in_stock → out_of_stock
-- [ETRÉ TOKYO] レースコットンキャミワンピース   : in_stock → out_of_stock
