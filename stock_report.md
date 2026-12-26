@@ -1,6 +1,6 @@
 # 日本购物网站库存报告
 
-更新时间：2026-12-26 14:00:51
+更新时间：2026-12-26 18:39:19
 
 ## 库存统计
 
@@ -9,6 +9,7 @@
 
 ## 最近库存变化
 
+- [ETRÉ TOKYO] カットオフユージュアリーシャツ   : in_stock → unknown
 - [ETRÉ TOKYO] クルーネックキャンディースリーブプルオーバー   : in_stock → out_of_stock
 - [ETRÉ TOKYO] ピンタックシャツ   : in_stock → out_of_stock
 - [ETRÉ TOKYO] SANTEカフプリーツシャツ   : in_stock → out_of_stock
@@ -58,4 +59,3 @@
 - [ETRÉ TOKYO] SANTEケープディテールオールインワン   : unknown → in_stock
 - [ETRÉ TOKYO] ジャガードタンクミニワンピース   : unknown → in_stock
 - [ETRÉ TOKYO] SHISEI SKINY BOOTS   : unknown → in_stock
-- [ETRÉ TOKYO] スウェードナロークロッグシューズ   : unknown → in_stock
