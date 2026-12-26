@@ -1,14 +1,20 @@
 # 日本购物网站库存报告
 
-更新时间：2026-12-26 01:03:16
+更新时间：2026-12-26 06:59:21
 
 ## 库存统计
 
-- ETRÉ TOKYO：商品 434 个，缺货规格 177 个
+- ETRÉ TOKYO：商品 434 个，缺货规格 183 个
 - LIFE's #203：商品 462 个，缺货规格 0 个
 
 ## 最近库存变化
 
+- [ETRÉ TOKYO] クルーネックキャンディースリーブプルオーバー   : in_stock → out_of_stock
+- [ETRÉ TOKYO] ピンタックシャツ   : in_stock → out_of_stock
+- [ETRÉ TOKYO] SANTEカフプリーツシャツ   : in_stock → out_of_stock
+- [ETRÉ TOKYO] ボリュームスリーブバルーンシャツ   : in_stock → out_of_stock
+- [ETRÉ TOKYO] サプルフェイクレザーシャツ   : in_stock → out_of_stock
+- [ETRÉ TOKYO] オーバーサイズデニムシャツ   : in_stock → out_of_stock
 - [ETRÉ TOKYO] コーティングサテンリバーシブルブルゾン   : unknown → in_stock
 - [ETRÉ TOKYO] アウトポケットボリュームスリーブブルゾン   : unknown → in_stock
 - [ETRÉ TOKYO] タイニーフラワーエンブロイダリーニットカーディガン   : unknown → in_stock
@@ -53,9 +59,3 @@
 - [ETRÉ TOKYO] ジャガードタンクミニワンピース   : unknown → in_stock
 - [ETRÉ TOKYO] SHISEI SKINY BOOTS   : unknown → in_stock
 - [ETRÉ TOKYO] スウェードナロークロッグシューズ   : unknown → in_stock
-- [ETRÉ TOKYO] スムースナロークロッグシューズ   : unknown → in_stock
-- [ETRÉ TOKYO] フェイクファーナロークロッグシューズ   : unknown → in_stock
-- [ETRÉ TOKYO] Wハンドルスウェードビッグトートバッグ   : unknown → in_stock
-- [ETRÉ TOKYO] ノットディティールレザーミニバッグ   : unknown → in_stock
-- [ETRÉ TOKYO] スウェードミドルトートバッグ   : unknown → in_stock
-- [ETRÉ TOKYO] ラムウールメルトンキャップ   : unknown → in_stock
