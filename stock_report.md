@@ -1,14 +1,21 @@
 # 日本购物网站库存报告
 
-更新时间：2027-01-01 03:30:11
+更新时间：2027-01-01 12:05:26
 
 ## 库存统计
 
-- ETRÉ TOKYO：商品 482 个，缺货规格 263 个
+- ETRÉ TOKYO：商品 482 个，缺货规格 269 个
 - LIFE's #203：商品 462 个，缺货规格 0 个
 
 ## 最近库存变化
 
+- [ETRÉ TOKYO] ペインターカーブパンツ   : in_stock → unknown
+- [ETRÉ TOKYO] SANTEセンタークリースセミワイドパンツ   : in_stock → out_of_stock
+- [ETRÉ TOKYO] スリークラインベルベットパンツ   : in_stock → out_of_stock
+- [ETRÉ TOKYO] デザインタックセンタープレスパンツ   : in_stock → out_of_stock
+- [ETRÉ TOKYO] SANTEタックAラインスカート   : in_stock → out_of_stock
+- [ETRÉ TOKYO] レオパードジャガードロングスカート   : in_stock → out_of_stock
+- [ETRÉ TOKYO] スカラレースアイラインマキシスカート   : in_stock → out_of_stock
 - [ETRÉ TOKYO] Dr.Vranjes 250ml   : in_stock → out_of_stock
 - [ETRÉ TOKYO] Dr.Vranjes 500ml   : in_stock → out_of_stock
 - [ETRÉ TOKYO] Dr.Vranjes 500ml REFILL   : in_stock → out_of_stock
@@ -52,10 +59,3 @@
 - [ETRÉ TOKYO] Dr.Vranjes ROSSO NOBILE 750ml DECANT   : out_of_stock → in_stock
 - [ETRÉ TOKYO] SANTEダブルクロスデザインネックオールインワン   : out_of_stock → in_stock
 - [ETRÉ TOKYO] SANTEケープディテールドレス   : out_of_stock → in_stock
-- [ETRÉ TOKYO] チェーンステッチテーブルマットセット   : out_of_stock → in_stock
-- [ETRÉ TOKYO] チェーンステッチコースターセット   : out_of_stock → in_stock
-- [ETRÉ TOKYO] チェーンステッチ割烹着   : out_of_stock → in_stock
-- [ETRÉ TOKYO] フェイクレザールームシューズ   : out_of_stock → in_stock
-- [ETRÉ TOKYO] ETRE TOKYO グロウヘアオイル   : out_of_stock → in_stock
-- [ETRÉ TOKYO] ETRE TOKYO グロウヘアワックス   : out_of_stock → in_stock
-- [ETRÉ TOKYO] ウォーターリペレントキルティングライナーミディコート   : out_of_stock → in_stock
