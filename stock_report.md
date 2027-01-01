@@ -1,14 +1,27 @@
 # 日本购物网站库存报告
 
-更新时间：2026-12-31 22:32:27
+更新时间：2027-01-01 03:30:11
 
 ## 库存统计
 
-- ETRÉ TOKYO：商品 482 个，缺货规格 251 个
+- ETRÉ TOKYO：商品 482 个，缺货规格 263 个
 - LIFE's #203：商品 462 个，缺货规格 0 个
 
 ## 最近库存变化
 
+- [ETRÉ TOKYO] Dr.Vranjes 250ml   : in_stock → out_of_stock
+- [ETRÉ TOKYO] Dr.Vranjes 500ml   : in_stock → out_of_stock
+- [ETRÉ TOKYO] Dr.Vranjes 500ml REFILL   : in_stock → out_of_stock
+- [ETRÉ TOKYO] Dr.Vranjes Collection 250ml   : in_stock → out_of_stock
+- [ETRÉ TOKYO] Dr.Vranjes Collection 500ml   : in_stock → out_of_stock
+- [ETRÉ TOKYO] Dr.Vranjes Collection 500ml REFILL   : in_stock → out_of_stock
+- [ETRÉ TOKYO] オーバーサイズパイルTee   : in_stock → unknown
+- [ETRÉ TOKYO] リラクシースウェットシャツ   : in_stock → out_of_stock
+- [ETRÉ TOKYO] スリークラインカフスロンTee   : in_stock → out_of_stock
+- [ETRÉ TOKYO] メッセージエンブロイダリーロンTee   : in_stock → out_of_stock
+- [ETRÉ TOKYO] パイルピンタックワイドパンツ   : in_stock → out_of_stock
+- [ETRÉ TOKYO] サプルダブルクロスカプリパンツ   : in_stock → out_of_stock
+- [ETRÉ TOKYO] スウェットテーパードパンツ   : in_stock → out_of_stock
 - [ETRÉ TOKYO] 2合炊き土鍋   : out_of_stock → in_stock
 - [ETRÉ TOKYO] カトラリーケース大   : out_of_stock → in_stock
 - [ETRÉ TOKYO] カトラリーケース小   : out_of_stock → in_stock
@@ -46,16 +59,3 @@
 - [ETRÉ TOKYO] ETRE TOKYO グロウヘアオイル   : out_of_stock → in_stock
 - [ETRÉ TOKYO] ETRE TOKYO グロウヘアワックス   : out_of_stock → in_stock
 - [ETRÉ TOKYO] ウォーターリペレントキルティングライナーミディコート   : out_of_stock → in_stock
-- [ETRÉ TOKYO] ウエストシェイプテーラードジャケット   : out_of_stock → in_stock
-- [ETRÉ TOKYO] ウールツイルボックスジャケット   : out_of_stock → in_stock
-- [ETRÉ TOKYO] SANTEウエストシェイプテーラージャケット   : out_of_stock → in_stock
-- [ETRÉ TOKYO] ボンディングニットフリースブルゾン   : out_of_stock → in_stock
-- [ETRÉ TOKYO] コーティングサテンリバーシブルブルゾン   : out_of_stock → in_stock
-- [ETRÉ TOKYO] アウトポケットボリュームスリーブブルゾン   : out_of_stock → in_stock
-- [ETRÉ TOKYO] タイニーフラワーエンブロイダリーニットカーディガン   : out_of_stock → in_stock
-- [ETRÉ TOKYO] カットオフユージュアリーシャツ   : out_of_stock → unknown
-- [ETRÉ TOKYO] コンフィーニットTee   : out_of_stock → in_stock
-- [ETRÉ TOKYO] ショルダーパットヘアリーニットプルオーバー   : out_of_stock → in_stock
-- [ETRÉ TOKYO] DEPENDREハイネックニットプルオーバー   : out_of_stock → in_stock
-- [ETRÉ TOKYO] フロントオープンロングニットキャミソール   : out_of_stock → in_stock
-- [ETRÉ TOKYO] ハイゲージワンショルダーニットプルオーバー   : out_of_stock → in_stock
